@@ -1,0 +1,7 @@
+# all colors are in RGB/RGBA hexadecimal.
+primary = "#071625"           # background color
+secondary = "#0f3a66"         # header, footer, and incoming connections color
+outgoing = "#58b2ff"          # outgoing connections color
+text_body = "#e6f1ff"         # body text color
+text_headers = "#ffffff"      # header and footer text color
+starred = "#7ad3ff"           # favorites' star color

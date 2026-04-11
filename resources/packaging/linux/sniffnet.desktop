@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Eltzone
+Comment=Application to comfortably monitor your network traffic
+Categories=Network;Utility;
+Icon=eltzone
+Exec=/usr/bin/eltzone
+StartupWMClass=eltzone
+Terminal=false

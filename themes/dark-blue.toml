@@ -1,0 +1,6 @@
+primary = "#071625"       # Main application background color
+secondary = "#0f3a66"     # Header, footer, and incoming connections color
+outgoing = "#58b2ff"      # Outgoing connections color
+text_body = "#e6f1ff"     # Body text color
+text_headers = "#ffffff"  # Header and footer text color
+starred = "#7ad3ff"       # Favorites star color

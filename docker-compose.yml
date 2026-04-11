@@ -1,0 +1,22 @@
+services:
+  eltzone:
+    build:
+      context: .
+    image: eltzone-browser:latest
+    container_name: eltzone
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      DISPLAY: :99
+      VNC_PORT: 5900
+      NOVNC_PORT: 6080
+      XVFB_WHD: 1440x900x24
+    ports:
+      - "6080:6080"
+    volumes:
+      - eltzone-config:/root/.config/eltzone
+    restart: unless-stopped
+
+volumes:
+  eltzone-config:
