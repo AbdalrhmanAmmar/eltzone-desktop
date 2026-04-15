@@ -1170,6 +1170,44 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "48c757948c5ede0e46177b7add2e67155f70e33c07fea8284df6576da70b3719"
 
 [[package]]
+name = "eltzone"
+version = "1.4.2"
+dependencies = [
+ "async-channel",
+ "chrono",
+ "clap",
+ "confy",
+ "ctrlc",
+ "dns-lookup",
+ "etherparse",
+ "gag",
+ "iced",
+ "listeners",
+ "maxminddb",
+ "pcap",
+ "phf",
+ "phf_codegen",
+ "phf_shared",
+ "picon",
+ "plotters",
+ "plotters-iced2",
+ "reqwest",
+ "rfd",
+ "rodio",
+ "rstest",
+ "rustrict",
+ "semver",
+ "serde",
+ "serde_json",
+ "serde_test",
+ "serial_test",
+ "splines",
+ "tokio",
+ "toml 1.1.2+spec-1.1.0",
+ "winres",
+]
+
+[[package]]
 name = "encoding_rs"
 version = "0.8.35"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4995,44 +5033,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "sniffnet"
-version = "1.4.2"
-dependencies = [
- "async-channel",
- "chrono",
- "clap",
- "confy",
- "ctrlc",
- "dns-lookup",
- "etherparse",
- "gag",
- "iced",
- "listeners",
- "maxminddb",
- "pcap",
- "phf",
- "phf_codegen",
- "phf_shared",
- "picon",
- "plotters",
- "plotters-iced2",
- "reqwest",
- "rfd",
- "rodio",
- "rstest",
- "rustrict",
- "semver",
- "serde",
- "serde_json",
- "serde_test",
- "serial_test",
- "splines",
- "tokio",
- "toml 1.1.2+spec-1.1.0",
- "winres",
-]
-
-[[package]]
 name = "socket2"
 version = "0.6.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5400,9 +5400,9 @@ checksum = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
 
 [[package]]
 name = "tokio"
-version = "1.51.0"
+version = "1.52.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2bd1c4c0fc4a7ab90fc15ef6daaa3ec3b893f004f915f2392557ed23237820cd"
+checksum = "a91135f59b1cbf38c91e73cf3386fca9bb77915c45ce2771460c9d92f0f3d776"
 dependencies = [
  "bytes",
  "libc",
