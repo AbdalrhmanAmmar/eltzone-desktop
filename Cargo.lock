@@ -1170,6 +1170,44 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "48c757948c5ede0e46177b7add2e67155f70e33c07fea8284df6576da70b3719"
 
 [[package]]
+name = "eltzone"
+version = "1.4.2"
+dependencies = [
+ "async-channel",
+ "chrono",
+ "clap",
+ "confy",
+ "ctrlc",
+ "dns-lookup",
+ "etherparse",
+ "gag",
+ "iced",
+ "listeners",
+ "maxminddb",
+ "pcap",
+ "phf",
+ "phf_codegen",
+ "phf_shared",
+ "picon",
+ "plotters",
+ "plotters-iced2",
+ "reqwest",
+ "rfd",
+ "rodio",
+ "rstest",
+ "rustrict",
+ "semver",
+ "serde",
+ "serde_json",
+ "serde_test",
+ "serial_test",
+ "splines",
+ "tokio",
+ "toml 1.1.2+spec-1.1.0",
+ "winres",
+]
+
+[[package]]
 name = "encoding_rs"
 version = "0.8.35"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2850,9 +2888,9 @@ dependencies = [
 
 [[package]]
 name = "maxminddb"
-version = "0.27.3"
+version = "0.28.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "76371bd37ce742f8954daabd0fde7f1594ee43ac2200e20c003ba5c3d65e2192"
+checksum = "faf6467428ad055b71e588bcedcbaf2ff605b3251deb0c52be4a04b674c546dd"
 dependencies = [
  "ipnetwork",
  "log",
@@ -4992,44 +5030,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "dd538fb6910ac1099850255cf94a94df6551fbdd602454387d0adb2d1ca6dead"
 dependencies = [
  "serde",
-]
-
-[[package]]
-name = "sniffnet"
-version = "1.4.2"
-dependencies = [
- "async-channel",
- "chrono",
- "clap",
- "confy",
- "ctrlc",
- "dns-lookup",
- "etherparse",
- "gag",
- "iced",
- "listeners",
- "maxminddb",
- "pcap",
- "phf",
- "phf_codegen",
- "phf_shared",
- "picon",
- "plotters",
- "plotters-iced2",
- "reqwest",
- "rfd",
- "rodio",
- "rstest",
- "rustrict",
- "semver",
- "serde",
- "serde_json",
- "serde_test",
- "serial_test",
- "splines",
- "tokio",
- "toml 1.1.2+spec-1.1.0",
- "winres",
 ]
 
 [[package]]
